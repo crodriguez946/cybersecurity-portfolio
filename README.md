@@ -14,7 +14,7 @@ Cybersecurity student with 8+ years of operational experience in healthcare comp
 
 | Category | Tools & Competencies |
 |---|---|
-| SIEM, Detection & Monitoring | Wazuh, Suricata (IDS), Elastic / Kibana (KQL), Sysmon, Windows Event Logs (4624, 4625, 4698, 7045), Alert Tuning, Wireshark, tshark, .pcap Analysis, Log Triage |
+| SIEM, Detection & Monitoring | Wazuh, Suricata (IDS), Elastic / Kibana (KQL), Sysmon, Windows Event Logs (4624, 4625, 4698, 7045), Alert Tuning, Wireshark, tshark, tcpdump, .pcap Analysis, Log Triage |
 | Digital Forensics & Analysis | FTK Imager, .E01 Disk Image Triage, YARA, SQLite Forensics, ExifTool, CyberChef, Hashcat, John the Ripper, Regex String Carving |
 | Networking & Infrastructure | Cisco IOS & Packet Tracer, Routing & Switching (EIGRP, RIP), VLANs, Subnetting, TCP/IP, DNS, Port Mirroring, OpenWrt, WireGuard, SSH, Nmap, SMB |
 | Operating Systems & Virtualization | Linux (Ubuntu, Kali, CLI, Bash, systemd), Windows (PowerShell, WinRE, NTFS, Group Policy, Active Directory Basics), KVM / libvirt, VirtualBox |
@@ -80,18 +80,18 @@ Cybersecurity student with 8+ years of operational experience in healthcare comp
 
 📄 [Read Full Investigation Write-Up](https://github.com/crodriguez946/cybersecurity-portfolio/blob/main/reports/ctf-deadface-conduct-unbecoming.md)
 
-### 5. Network Traffic Analysis & Packet Inspection
+### 5. DNS Resolution Failure — Incident Report (Google Cybersecurity Certificate Activity)
 
-**Objective:** Investigate suspicious network activity and DNS resolution failures using Wireshark and command-line packet tools to isolate protocol anomalies.
+**Objective:** Analyze a tcpdump log from a simulated incident where customers could not reach a website, identify the failing protocol, and write an incident report.
 
-**Environment:** Ubuntu Linux, Wireshark, tshark.
+**Environment:** tcpdump log analysis (course-provided scenario).
 
 **Key Actions:**
-- Analyzed packet captures (.pcap) to trace connection sequences, handshakes, and DNS/ICMP traffic behavior.
-- Filtered DNS and HTTP traffic to detect anomalous outbound requests and protocol timing irregularities.
-- Extracted transmission artifacts and documented Indicators of Compromise (IoCs) in a structured incident summary.
+- Identified ICMP "port unreachable" (type 3, code 3) replies from the DNS server (203.0.113.2) to UDP/53 A-record queries.
+- Traced the failed lookup by its DNS query ID (35084) to link the request to the error.
+- Ranked 3 root-cause hypotheses (service outage, firewall/ACL block, DoS) and wrote containment and escalation recommendations.
 
-📄 [Read Full Incident Report Write-Up](https://github.com/crodriguez946/cybersecurity-portfolio/blob/main/reports/incident-report-dns-triage.md)
+📄 [Read Full Incident Report](https://github.com/crodriguez946/cybersecurity-portfolio/blob/main/reports/incident-report-dns-triage.md)
 
 ### 6. Defense-in-Depth Security Recommendations for IOTBN Inc. (GRC — Course Project)
 
