@@ -1,6 +1,6 @@
 # Carina Esparza | Cybersecurity Portfolio
 
-📍 San Antonio, TX | 🔗 [LinkedIn](https://www.linkedin.com/in/carina-esparza-199994316) | 🏆 [NCL Scouting Report](https://cyberskyline.com/report/3E4VCHMB6NRW) | 🦊 [GitLab](https://gitlab.com/carinaonigiri) | ✉️ carinaonigiri@gmail.com
+📍 San Antonio, TX | 🔗 [LinkedIn](https://www.linkedin.com/in/carina-esparza-199994316) | 🏆 [NCL Scouting Report](https://cyberskyline.com/report/3E4VCHMB6NRW) | ✉️ carinaonigiri@gmail.com
 
 ## 🛡️ About Me
 
