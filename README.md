@@ -8,7 +8,7 @@ Cybersecurity student with 8+ years of operational experience in healthcare comp
 
 - 🎯 **Target Roles:** SOC Analyst (Tier 1) | GRC Analyst | Information Security Associate
 - 🛠️ **Leadership & Practice:** NCL Team Captain, NightHAX (Fall 2026) | Club Captain, NightHAX (Spring 2027) | Home SOC Lab | CTF Competitions (NCL, DEADFACE, HTB)
-- 🎓 **Education:** A.A.S. in Cyber Defense, Northeast Lakeview College (Expected Dec 2027, 3.7 GPA) | Phi Theta Kappa | CIMA-LSAMP Scholar
+- 🎓 **Education:** A.A.S. in Cyber Defense, Northeast Lakeview College (Expected Dec 2027, 4.0 GPA) | Phi Theta Kappa | CIMA-LSAMP Scholar
 
 ## 🧰 Technical Skills & Tools
 
